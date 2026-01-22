@@ -1,0 +1,65 @@
+/**
+ * Brand CSS - Auto-generated from brand.config.ts
+ * Do not edit manually!
+ */
+
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@600&family=Inter:wght@400;700&display=swap');
+
+:root {
+  /* Brand colors */
+  --brand-primary: #2e8555;
+  --brand-accent: #25c2a0;
+  --brand-neutral: #25c2a0;
+
+  /* Infima primary color variants */
+  --ifm-color-primary: #2e8555;
+  --ifm-color-primary-dark: #277249;
+  --ifm-color-primary-darker: #236741;
+  --ifm-color-primary-darkest: #1E5738;
+  --ifm-color-primary-light: #349861;
+  --ifm-color-primary-lighter: #38A368;
+  --ifm-color-primary-lightest: #3DB372;
+
+  /* Typography */
+  --ifm-font-family-base: 'Inter', sans-serif;
+  --ifm-heading-font-family: 'Inter', sans-serif;
+  --ifm-heading-font-weight: 600;
+
+  --ifm-code-font-size: 95%;
+}
+
+/* Dark mode */
+[data-theme='dark'] {
+  /* Neutral dark mode - traditional dark background */
+  --ifm-background-color: #1b1b1d;
+  --ifm-background-surface-color: #242526;
+  --ifm-color-primary: var(--brand-neutral);
+  --ifm-color-primary-light: #29D6B1;
+  --ifm-color-primary-lighter: #36D9B5;
+  --ifm-color-primary-lightest: #47DCBC;
+}
+
+/* Dark navbar - light text on dark background */
+.navbar {
+  background-color: var(--brand-primary);
+}
+
+.navbar__title,
+.navbar__link {
+  font-family: var(--ifm-heading-font-family);
+  color: #FFFFFF !important;
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+  color: var(--brand-accent) !important;
+}
+
+.navbar .clean-btn {
+  color: #FFFFFF;
+}
+
+.navbar .clean-btn:hover {
+  color: var(--brand-accent);
+}
